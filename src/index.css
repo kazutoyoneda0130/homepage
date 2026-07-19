@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Shippori+Mincho:wght@400;600&display=swap');
+
+:root {
+  --bg: #f5ede1;
+  --surface: #fffaf3;
+  --surface2: #ece0cd;
+  --border: rgba(44, 33, 24, 0.12);
+  --border2: rgba(44, 33, 24, 0.18);
+  --text: #2c2118;
+  --muted: #5c4e40;
+  --accent: #b5502f;
+  --accent-soft: rgba(181, 80, 47, 0.12);
+  --green: #3f7050;
+  --green-soft: rgba(63, 112, 80, 0.14);
+  --shadow: 0 8px 22px rgba(44, 33, 24, 0.08);
+  --shadow-hover: 0 16px 34px rgba(44, 33, 24, 0.14);
+
+  --sans: 'Zen Kaku Gothic New', 'Hiragino Sans', sans-serif;
+  --serif: 'Shippori Mincho', serif;
+  --r: 18px;
+
+  font: 16px/165% var(--sans);
+  letter-spacing: 0.02em;
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background: var(--bg);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+h1,
+h2 {
+  font-family: var(--serif);
+  font-weight: 600;
+  color: var(--text);
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}

@@ -29,4 +29,13 @@ export const projects: Project[] = [
     stack: ["FastAPI", "SQLite", "React"],
     status: "開発中",
   },
+  {
+    id: "kakeibo-app",
+    name: "家計簿アプリ",
+    tagline: "カテゴリ別収支・予算管理 + Gmail自動取り込み",
+    description:
+      "収入・支出をカテゴリ分けして記録し、月次サマリーとグラフ、カテゴリ別予算の超過アラートで家計を可視化する。三井住友カードの利用通知メールから取引候補を自動抽出する機能も持つ(誤読を防ぐため、必ず下書きとして確認してから記帳)。",
+    stack: ["FastAPI", "SQLite", "React", "Recharts"],
+    status: "開発中",
+  },
 ];
